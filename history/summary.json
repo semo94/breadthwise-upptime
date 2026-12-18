@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.breadthwise.ca.ico",
     "slug": "breadthwise-api",
     "status": "up",
-    "uptime": "99.75%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.75%",
-    "time": 23721,
-    "timeDay": 37494,
-    "timeWeek": 35146,
-    "timeMonth": 32183,
-    "timeYear": 23721,
+    "uptime": "99.70%",
+    "uptimeDay": "86.74%",
+    "uptimeWeek": "98.11%",
+    "uptimeMonth": "99.56%",
+    "uptimeYear": "99.70%",
+    "time": 23706,
+    "timeDay": 26675,
+    "timeWeek": 31830,
+    "timeMonth": 31181,
+    "timeYear": 23706,
     "dailyMinutesDown": {
       "2026-03-19": 43,
       "2026-03-23": 19,
@@ -33,7 +33,8 @@
       "2026-04-26": 19,
       "2026-05-16": 25,
       "2026-08-20": 64,
-      "2026-10-14": 150
+      "2026-10-14": 150,
+      "2026-12-18": 191
     }
   },
   {
@@ -49,8 +50,8 @@
     "uptimeYear": "100.00%",
     "time": 253,
     "timeDay": 282,
-    "timeWeek": 285,
-    "timeMonth": 241,
+    "timeWeek": 294,
+    "timeMonth": 243,
     "timeYear": 253,
     "dailyMinutesDown": {}
   }
